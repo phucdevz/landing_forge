@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi"><head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Giỏ hàng Landing Forge</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg"/>
+    <link rel="alternate icon" href="../../favicon.ico"/>
+    <link rel="apple-touch-icon" href="../../favicon.svg"/>
+    <!-- External CSS -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="../../assets/css/main.css" rel="stylesheet"/>
+    <link href="../../assets/css/cart.css" rel="stylesheet"/>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Tailwind Config -->
+    <script src="../../assets/js/tailwind-config.js"></script>
+    
+    <!-- Common Animations -->
+    <script src="../../assets/js/animations.js"></script>
+  
+    <!-- Page Specific JS -->
+    <script src="../../assets/js/cart.js"></script>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display page-transition">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+      <div class="layout-container flex h-full grow flex-col">
+        <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 px-4 sm:px-8 md:px-16 lg:px-24 py-4 sticky top-0 z-50 bg-background-light dark:bg-background-dark/80 backdrop-blur-sm transition-shadow duration-300">
+          <a href="../../index.html" class="flex items-center gap-4 text-black dark:text-white"><div class="size-6">
+            <svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+              <path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill-opacity="0.5" fill-rule="evenodd"></path>
+                <path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill-rule="evenodd"></path>
+                </svg>
+              </div><h2 class="text-black dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Landing Forge</h2></a>
+            </div>
+            <div class="hidden md:flex items-center gap-9 text-sm font-medium text-gray-600 dark:text-gray-300">
+              <a class="hover:text-primary transition-colors" href="../../index.html">Trang chủ</a>
+                <a class="hover:text-primary transition-colors" href="../shop/shop.html">Sản phẩm</a>
+                  <a class="hover:text-primary transition-colors" href="../about/about.html">Về chúng tôi</a>
+                    <a class="hover:text-primary transition-colors" href="../services/services.html">Liên hệ</a>
+                    </div>
+                    <div class="flex flex-1 justify-end gap-3 sm:gap-4">
+                      <a href="../cart/cart.html" class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hidden sm:flex"><span class="truncate">Giỏ hàng (1)</span></a>
+                      </div>
+                      <div class="flex flex-col divide-y divide-gray-200 dark:divide-white/10">
+                        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 py-6">
+                          <div class="flex-shrink-0">
+                            <div class="bg-center bg-no-repeat aspect-video bg-cover rounded-lg h-16 w-28 sm:h-20 sm:w-36" data-alt="Real Estate Landing Page Thumbnail" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB0hvDZrA42WIYMdTymPCCkqICN8QJLLDQILvC5_udWSKtnf0gb-134YZ_iOVPs30JqSKi8ByiEghn0mko8Whm3Wvgso2Z_e-uL4IJcXth0Mv5lXgMEBrLEMe_r2TqC9TVeLZ-bfm2yo5xKxP6cibi4g2_d_212ECk1hMLkbwSgJ_OzV7eWN89_FBk6wc6BvWnuqk50z-E2MyOFdVVdTZ7QoTlwRsS7exgcfnR6ApimfMeqhuKP9jz21L0ROUTWUlkRhDCS1f4N8gKj");'></div>
+                            </div>
+                            <div class="flex-1 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                              <div class="flex flex-col justify-center">
+                                <p class="text-black dark:text-white text-base font-medium leading-normal line-clamp-1">Mẫu Landing Page Bất động sản A</p>
+                                  <p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Mã nguồn kỹ thuật số</p>
+                                  </div>
+                                  <div class="flex items-center justify-between sm:justify-end gap-4 w-full sm:w-auto">
+                                    <div class="flex items-center gap-2">
+                                      <button class="size-8 rounded-md border border-gray-300 dark:border-white/20 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10 transition-colors">-</button>
+                                        <span class="w-8 text-center text-black dark:text-white font-medium">1</span>
+                                          <button class="size-8 rounded-md border border-gray-300 dark:border-white/20 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10 transition-colors">+</button>
+                                          </div>
+                                          <p class="text-black dark:text-white text-base font-semibold w-28 text-left sm:text-right">2.500.000đ</p>
+                                            <button class="shrink-0 text-gray-500 dark:text-gray-400 hover:text-red-500 transition-colors p-2">
+                                              <span class="material-symbols-outlined">delete</span>
+                                              </button>
+                                            </div>
+                                          </div>
+                                        </div>
+                                        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 py-6">
+                                          <div class="flex-shrink-0">
+                                            <div class="bg-center bg-no-repeat aspect-video bg-cover rounded-lg h-16 w-28 sm:h-20 sm:w-36" data-alt="Travel Landing Page Thumbnail" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD5iGWm-ZeFJGIRZ1ufYPxGwbIlTQoJ6eyY0z3FcZBvFOV-VS4r3d-k-wJP8AJBN6pT36NiBBxpz1hWyLuwv0Kb84oRkNyprYRw-YgxsqYxKOpuayJvSmETpkV7ePCIppEcMt5_kT-CWw_5274rIiml4QVKqmF3bs18w0jDiX1vcwWXC0qh-gM86azDvTHIUa8ChH3h3llK4SLxjoCNv3A2NN6Ef1pP5lHdU8Izhgst38mt86UJhDuIYuNZXXv3QHGiml8VAlhJhk7J");'></div>
+                                            </div>
+                                            <div class="flex-1 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                                              <div class="flex flex-col justify-center">
+                                                <p class="text-black dark:text-white text-base font-medium leading-normal line-clamp-1">Mẫu Landing Page Du lịch B</p>
+                                                  <p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Mã nguồn kỹ thuật số</p>
+                                                  </div>
+                                                  <div class="flex items-center justify-between sm:justify-end gap-4 w-full sm:w-auto">
+                                                    <div class="flex items-center gap-2">
+                                                      <button class="size-8 rounded-md border border-gray-300 dark:border-white/20 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10 transition-colors">-</button>
+                                                        <span class="w-8 text-center text-black dark:text-white font-medium">1</span>
+                                                          <button class="size-8 rounded-md border border-gray-300 dark:border-white/20 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10 transition-colors">+</button>
+                                                          </div>
+                                                          <p class="text-black dark:text-white text-base font-semibold w-28 text-left sm:text-right">1.800.000đ</p>
+                                                            <button class="shrink-0 text-gray-500 dark:text-gray-400 hover:text-red-500 transition-colors p-2">
+                                                              <span class="material-symbols-outlined">delete</span>
+                                                              </button>
+                                                            </div>
+                                                          </div>
+                                                        </div>
+                                                      </div>
+                                                      <div class="mt-4">
+                                                        <a class="text-primary hover:underline text-sm font-medium flex items-center gap-2" href="#">
+                                                          <span class="material-symbols-outlined">arrow_back</span>
+                                                            Tiếp tục mua sắm
+                                                          </a>
+                                                        </div>
+                                                      </div>
+                                                      <div class="lg:col-span-1">
+                                                        <div class="bg-gray-100 dark:bg-black/20 rounded-xl p-6 sticky top-28">
+                                                          <h3 class="text-xl font-bold text-black dark:text-white mb-6">Tóm tắt đơn hàng</h3>
+                                                            <div class="space-y-4 text-sm">
+                                                              <div class="flex justify-between">
+                                                                <span class="text-gray-600 dark:text-gray-300">Tạm tính</span>
+                                                                  <span class="font-medium text-black dark:text-white">4.300.000đ</span>
+                                                                  </div>
+                                                                  <div class="flex justify-between">
+                                                                    <span class="text-gray-600 dark:text-gray-300">Giảm giá</span>
+                                                                      <span class="font-medium text-black dark:text-white">-0đ</span>
+                                                                      </div>
+                                                                    </div>
+                                                                    <div class="my-6 border-t border-dashed border-gray-300 dark:border-white/20"></div>
+                                                                      <div class="flex justify-between items-center mb-6">
+                                                                        <span class="text-base font-bold text-black dark:text-white">Thành tiền</span>
+                                                                          <span class="text-xl font-bold text-black dark:text-white">4.300.000đ</span>
+                                                                          </div>
+                                                                          <div class="flex flex-col gap-3">
+                                <a href="../checkout/checkout.html" class="w-full h-12 px-6 bg-primary text-white rounded-lg text-base font-bold flex items-center justify-center gap-2 hover:bg-primary/90 transition-colors ripple scale-in">
+                                    Tiến hành thanh toán
+                                    <span class="material-symbols-outlined">arrow_forward</span>
+                                </a>
+                                                                              <div class="text-xs text-gray-500 dark:text-gray-400 text-center">
+                                                                                Bạn sẽ nhận được mã nguồn qua email ngay sau khi thanh toán thành công.
+                                                                              </div>
+                                                                            </div>
+                                                                          </div>
+                                                                        </div>
+                                                                      </div>
+                                                                    </div>
+                                                                  </main>
+      <!-- Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+                                                                                                </div>
+                                                                                              </div>
+
+                                                                                            </div>
+  
+  <!-- Components Loader - Load at end of body -->
+  <script src="../../assets/js/components.js"></script>
+</body></html>

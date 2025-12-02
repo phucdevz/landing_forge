@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Trang cửa hàng Landing Forge</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg"/>
+  <link rel="alternate icon" href="../../favicon.ico"/>
+  <link rel="apple-touch-icon" href="../../favicon.svg"/>
+  <!-- External CSS -->
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800;900&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+  <link href="../../assets/css/main.css" rel="stylesheet"/>
+  <link href="../../assets/css/shop.css" rel="stylesheet"/>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Tailwind Config -->
+  <script src="../../assets/js/tailwind-config.js"></script>
+  
+  <!-- Common Animations -->
+  <script src="../../assets/js/animations.js"></script>
+  
+  <!-- Page Specific JS -->
+  <script src="../../assets/js/shop.js"></script>
+  
+  <!-- Components Loader -->
+  <script src="../../assets/js/components.js"></script>
+  
+  <!-- Dark Mode Handler - Load after components to ensure header is ready -->
+  <script src="../../assets/js/dark-mode.js"></script>
+</head>
+<body class="bg-white dark:bg-gray-900 font-display text-gray-800 dark:text-gray-200 page-transition">
+  <div class="relative flex h-auto min-h-screen w-full flex-col">
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"></div>
+
+
+    <!-- Hero Section -->
+    <section class="shop-hero bg-gradient-to-br from-blue-50 dark:from-gray-900 via-white dark:via-gray-900 to-blue-50/30 dark:to-gray-900 border-b border-blue-200/50 dark:border-gray-800/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <div class="flex items-center gap-2 text-sm text-gray-600 dark:text-gray-400 mb-4 fade-on-scroll">
+          <a href="../../index.html" class="hover:text-primary dark:hover:text-blue-400 transition-colors">Trang chủ</a>
+          <span class="material-symbols-outlined text-base">chevron_right</span>
+          <span class="text-gray-900 dark:text-white">Cửa hàng</span>
+        </div>
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div class="fade-on-scroll">
+            <h1 class="text-gray-900 dark:text-white text-4xl sm:text-5xl font-black leading-tight tracking-tight mb-3">
+              Khám phá kho <span class="text-primary dark:text-blue-400">Landing Page</span>
+            </h1>
+            <p class="text-gray-700 dark:text-gray-300 text-lg max-w-2xl">
+              Hơn 1000+ mẫu landing page chuyên nghiệp, tối ưu SEO và dễ dàng tùy chỉnh cho mọi ngành nghề.
+            </p>
+          </div>
+          <div class="flex items-center gap-4 fade-on-scroll">
+            <div class="flex items-center gap-2 px-4 py-2 rounded-lg bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm border border-blue-200/50 dark:border-gray-700/50 shadow-md">
+              <span class="material-symbols-outlined text-primary dark:text-blue-400 text-xl">verified</span>
+              <span class="text-sm font-semibold text-gray-900 dark:text-white">1000+ Mẫu</span>
+            </div>
+            <div class="flex items-center gap-2 px-4 py-2 rounded-lg bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm border border-blue-200/50 dark:border-gray-700/50 shadow-md">
+              <span class="material-symbols-outlined text-primary dark:text-blue-400 text-xl">star</span>
+              <span class="text-sm font-semibold text-gray-900 dark:text-white">4.9/5</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="flex-grow w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+      <div class="flex flex-col lg:flex-row gap-8 lg:gap-12">
+        <!-- Filter Sidebar -->
+        <aside class="w-full lg:w-72 flex-shrink-0">
+          <div class="sticky top-24 space-y-6">
+            <!-- Categories Filter -->
+            <div class="filter-section bg-white/80 dark:bg-gray-900/50 backdrop-blur-sm rounded-2xl border border-blue-200/50 dark:border-gray-800/50 p-6">
+              <h3 class="text-gray-900 dark:text-white text-lg font-bold mb-4 flex items-center gap-2">
+                  <span class="material-symbols-outlined text-primary dark:text-blue-400 text-xl">category</span>
+                Danh mục
+              </h3>
+              <div class="space-y-2">
+                <label class="filter-item flex gap-3 py-2.5 px-3 rounded-lg cursor-pointer hover:bg-blue-50 dark:hover:bg-gray-800/50 transition-colors">
+                  <input class="h-5 w-5 rounded border-gray-300 dark:border-gray-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-2 focus:ring-primary/50" type="checkbox"/>
+                  <span class="text-gray-700 dark:text-gray-300 text-sm font-medium">Bất động sản</span>
+                  <span class="ml-auto text-xs text-gray-600 dark:text-gray-400">(45)</span>
+                </label>
+                <label class="filter-item flex gap-3 py-2.5 px-3 rounded-lg cursor-pointer hover:bg-blue-50 dark:hover:bg-gray-800/50 transition-colors">
+                  <input class="h-5 w-5 rounded border-gray-300 dark:border-gray-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-2 focus:ring-primary/50" type="checkbox"/>
+                  <span class="text-gray-700 dark:text-gray-300 text-sm font-medium">Mỹ phẩm</span>
+                  <span class="ml-auto text-xs text-gray-600 dark:text-gray-400">(32)</span>
+                </label>
+                <label class="filter-item flex gap-3 py-2.5 px-3 rounded-lg cursor-pointer hover:bg-blue-50 dark:hover:bg-gray-800/50 transition-colors">
+                  <input class="h-5 w-5 rounded border-gray-300 dark:border-gray-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-2 focus:ring-primary/50" type="checkbox"/>
+                  <span class="text-gray-700 dark:text-gray-300 text-sm font-medium">Giáo dục</span>
+                  <span class="ml-auto text-xs text-gray-600 dark:text-gray-400">(28)</span>
+                </label>
+                <label class="filter-item flex gap-3 py-2.5 px-3 rounded-lg cursor-pointer hover:bg-blue-50 dark:hover:bg-gray-800/50 transition-colors">
+                  <input class="h-5 w-5 rounded border-gray-300 dark:border-gray-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-2 focus:ring-primary/50" type="checkbox"/>
+                  <span class="text-gray-700 dark:text-gray-300 text-sm font-medium">Tài chính</span>
+                  <span class="ml-auto text-xs text-gray-600 dark:text-gray-400">(38)</span>
+                </label>
+                <label class="filter-item flex gap-3 py-2.5 px-3 rounded-lg cursor-pointer hover:bg-blue-50 dark:hover:bg-gray-800/50 transition-colors">
+                  <input class="h-5 w-5 rounded border-gray-300 dark:border-gray-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-2 focus:ring-primary/50" type="checkbox"/>
+                  <span class="text-gray-700 dark:text-gray-300 text-sm font-medium">Công nghệ</span>
+                  <span class="ml-auto text-xs text-gray-600 dark:text-gray-400">(52)</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Price Filter -->
+            <div class="filter-section bg-white/80 dark:bg-gray-900/50 backdrop-blur-sm rounded-2xl border border-blue-200/50 dark:border-gray-800/50 p-6">
+              <h3 class="text-gray-900 dark:text-white text-lg font-bold mb-4 flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary dark:text-blue-400 text-xl">payments</span>
+                Khoảng giá
+              </h3>
+              <div class="space-y-4">
+                <div class="relative flex w-full flex-col items-start justify-between gap-3">
+                  <div class="flex h-2 w-full items-center rounded-full bg-gray-200 dark:bg-gray-700/50">
+                    <div class="relative w-full h-full">
+                      <div class="absolute h-full rounded-full bg-gradient-to-r from-primary to-blue-500" style="left: 10%; right: 30%;"></div>
+                      <div class="absolute -top-1.5" style="left: 10%;">
+                        <div class="size-5 rounded-full bg-white dark:bg-gray-700 border-2 border-primary cursor-pointer shadow-lg hover:scale-110 transition-transform"></div>
+                      </div>
+                      <div class="absolute -top-1.5" style="right: 30%;">
+                        <div class="size-5 rounded-full bg-white dark:bg-gray-700 border-2 border-primary cursor-pointer shadow-lg hover:scale-110 transition-transform"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex justify-between w-full text-sm font-semibold">
+                    <span class="text-primary">500.000đ</span>
+                    <span class="text-primary">3.500.000đ</span>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-2">
+                  <button class="w-full flex items-center justify-center gap-2 rounded-xl h-11 px-4 text-sm font-semibold bg-gradient-to-r from-primary to-blue-600 text-white hover:from-primary/90 hover:to-blue-500 transition-all hover:scale-105 shadow-lg shadow-primary/20 ripple">
+                    <span class="material-symbols-outlined text-lg">check</span>
+                    Áp dụng
+                  </button>
+                  <button class="w-full flex items-center justify-center gap-2 rounded-xl h-11 px-4 text-sm font-semibold bg-gray-100 bg-white text-gray-700 text-gray-700 hover:bg-gray-200 hover:bg-blue-100 transition-colors">
+                    <span class="material-symbols-outlined text-lg">refresh</span>
+                    Xóa bộ lọc
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Trust Badges -->
+            <div class="filter-section bg-gradient-to-br from-primary/10 dark:from-primary/20 to-blue-500/10 dark:to-blue-500/20 rounded-2xl border border-primary/20 dark:border-primary/30 p-6">
+              <h3 class="text-gray-900 dark:text-white text-lg font-bold mb-4 flex items-center gap-2">
+                  <span class="material-symbols-outlined text-primary dark:text-blue-400 text-xl">verified_user</span>
+                Đảm bảo chất lượng
+              </h3>
+              <div class="space-y-3">
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                  <div>
+                    <p class="text-sm font-semibold text-gray-900 dark:text-white">Mã nguồn sạch</p>
+                    <p class="text-xs text-gray-600 dark:text-gray-400">100% tối ưu và dễ tùy chỉnh</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-primary text-xl">security</span>
+                  <div>
+                    <p class="text-sm font-semibold text-gray-900 text-gray-900">Bảo hành trọn đời</p>
+                    <p class="text-xs text-gray-600 text-gray-600">Hỗ trợ cập nhật miễn phí</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-primary text-xl">support_agent</span>
+                  <div>
+                    <p class="text-sm font-semibold text-gray-900 text-gray-900">Hỗ trợ 24/7</p>
+                    <p class="text-xs text-gray-600 text-gray-600">Đội ngũ chuyên nghiệp</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Products Grid -->
+        <div class="flex-1">
+          <!-- Header with Sort -->
+          <div class="flex flex-wrap justify-between gap-4 items-center mb-8">
+            <div class="flex flex-col gap-1 fade-on-scroll">
+              <p class="text-sm text-gray-500 text-gray-600">Hiển thị <span class="font-semibold text-gray-900 text-gray-900">6</span> trong <span class="font-semibold text-gray-900 text-gray-900">1000+</span> sản phẩm</p>
+            </div>
+            <div class="relative">
+              <select class="form-select appearance-none bg-white/50 bg-white/80 backdrop-blur-sm border border-gray-300 border-gray-300 rounded-xl py-2.5 pl-4 pr-10 text-sm font-medium focus:border-primary focus:ring-2 focus:ring-primary/50 transition-all">
+                <option>Sắp xếp: Phổ biến nhất</option>
+                <option>Sắp xếp: Mới nhất</option>
+                <option>Giá: Thấp đến cao</option>
+                <option>Giá: Cao đến thấp</option>
+              </select>
+              <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-gray-700 text-gray-700">
+                <span class="material-symbols-outlined text-xl">expand_more</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Products Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6 sm:gap-8">
+            <!-- Product Card 1 -->
+            <div class="shop-product-card group relative flex flex-col overflow-hidden rounded-2xl border border-gray-200/50 border-blue-200/50 bg-white/50 bg-white/80 backdrop-blur-sm transition-all hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10 fade-on-scroll stagger-item">
+              <div class="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-gray-50 to-gray-100">
+                <img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Modern house with a clean facade and swimming pool" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSUwcVbm7RjmMmZy8pMPmRZ3xrK8M6ObAbesVlRrFDu-rwCSlH-YoTPbaeSL0uHIUke1b6mT5_kroYbgUsc6FERCA2l8ehuWmlpauvhpgl7ru-QOgUXjUbh8_sR9KJVFMHKJ0wM5LFp8NK12e0LeInFe5ZkHFo17hbIHmBiSU4b06vituMKLyc3qSFwhTe56I5yUFhJ9btd5LKijTu18T34tk9KY-S-GO_Rn2oTEv2qQdZbZaD_rfXubITGAuyD7GQkvGiTo0JcQUz"/>
+                <div class="absolute top-3 left-3">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/90 backdrop-blur-sm text-white text-xs font-bold">
+                    <span class="material-symbols-outlined text-sm">star</span>
+                    4.9
+                  </span>
+                </div>
+                <div class="absolute top-3 right-3">
+                  <button class="p-2 rounded-full bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm hover:bg-white dark:hover:bg-gray-700 transition-colors opacity-0 group-hover:opacity-100">
+                    <span class="material-symbols-outlined text-lg">favorite</span>
+                  </button>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-white/90 dark:from-gray-900/90 via-white/20 dark:via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex items-center gap-2 mb-2">
+                  <span class="px-2 py-0.5 rounded-md bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-400 text-xs font-semibold">Bất động sản</span>
+                  <span class="px-2 py-0.5 rounded-md bg-green-500/10 dark:bg-green-500/20 text-green-500 dark:text-green-400 text-xs font-semibold">Bán chạy</span>
+                </div>
+                <h4 class="font-bold text-lg text-gray-900 dark:text-white mb-2 group-hover:text-primary dark:group-hover:text-blue-400 transition-colors">Landing Page Bất động sản</h4>
+                <p class="text-sm text-gray-600 dark:text-gray-400 mb-3 line-clamp-2">Thiết kế chuyên nghiệp cho ngành bất động sản với gallery ảnh và form liên hệ tối ưu.</p>
+                <div class="flex items-center justify-between mt-auto">
+                  <div>
+                    <p class="text-2xl font-black text-primary dark:text-blue-400 mb-1">1.500.000đ</p>
+                    <p class="text-xs text-gray-500 dark:text-gray-400 line-through">2.000.000đ</p>
+                  </div>
+                  <div class="flex items-center gap-1 text-yellow-400">
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                  </div>
+                </div>
+              </div>
+              <div class="absolute inset-0 bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 gap-3 px-4">
+                <a href="../product/product.html" class="flex items-center justify-center gap-2 rounded-xl h-11 px-5 text-sm font-semibold bg-white dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 transition-all hover:scale-105 shadow-lg">
+                  <span class="material-symbols-outlined text-lg">visibility</span>
+                  Xem chi tiết
+                </a>
+                <a href="../cart/cart.html" class="flex items-center justify-center gap-2 rounded-xl h-11 px-5 text-sm font-semibold bg-gradient-to-r from-primary to-blue-600 text-white hover:from-primary/90 hover:to-blue-500 transition-all hover:scale-105 shadow-lg shadow-primary/30">
+                  <span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+                  Thêm vào giỏ
+                </a>
+              </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="shop-product-card group relative flex flex-col overflow-hidden rounded-2xl border border-gray-200/50 border-blue-200/50 bg-white/50 bg-white/80 backdrop-blur-sm transition-all hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10 fade-on-scroll stagger-item">
+              <div class="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-gray-50 to-gray-100">
+                <img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Various cosmetic products arranged neatly on a pastel background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqYJsQqbbyjb0Yi0QwKPyveuqELuad3ZV-bkYUmOs7yHyLjMExcOcpoVgCL9x1TW_NnPvLrvGqcakBONbfSQYznBpkoU_dXjkEJBnmZUMthiFgz73izUVFcV1C5NANs7xWm6fyf-yT3vBkxiImUfvi-w7FsqlIBwZZs8tSCqEf8HYBzcxwvIDxyvZvhdx7fjHwr6ezOVCBfUsBMq6sBiQK4jt7eHyP6coadO6XqhhHhZd1E7CpTw4d8ULy-e738iS2EmG2u4zOyHK_"/>
+                <div class="absolute top-3 left-3">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/90 backdrop-blur-sm text-white text-xs font-bold">
+                    <span class="material-symbols-outlined text-sm">star</span>
+                    4.8
+                  </span>
+                </div>
+                <div class="absolute top-3 right-3">
+                  <button class="p-2 rounded-full bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm hover:bg-white dark:hover:bg-gray-700 transition-colors opacity-0 group-hover:opacity-100">
+                    <span class="material-symbols-outlined text-lg">favorite</span>
+                  </button>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-white/90 dark:from-gray-900/90 via-white/20 dark:via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex items-center gap-2 mb-2">
+                  <span class="px-2 py-0.5 rounded-md bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-400 text-xs font-semibold">Mỹ phẩm</span>
+                  <span class="px-2 py-0.5 rounded-md bg-blue-500/10 dark:bg-blue-500/20 text-blue-500 dark:text-blue-400 text-xs font-semibold">Mới</span>
+                </div>
+                <h4 class="font-bold text-lg text-gray-900 text-gray-900 mb-2 group-hover:text-primary transition-colors">Landing Page Mỹ phẩm</h4>
+                <p class="text-sm text-gray-600 text-gray-600 mb-3 line-clamp-2">Thiết kế sang trọng cho thương hiệu mỹ phẩm với showcase sản phẩm nổi bật.</p>
+                <div class="flex items-center justify-between mt-auto">
+                  <div>
+                    <p class="text-2xl font-black text-primary mb-1">1.200.000đ</p>
+                  </div>
+                  <div class="flex items-center gap-1 text-yellow-400">
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                  </div>
+                </div>
+              </div>
+              <div class="absolute inset-0 bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 gap-3 px-4">
+                <a href="../product/product.html" class="flex items-center justify-center gap-2 rounded-xl h-11 px-5 text-sm font-semibold bg-white dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 transition-all hover:scale-105 shadow-lg">
+                  <span class="material-symbols-outlined text-lg">visibility</span>
+                  Xem chi tiết
+                </a>
+                <a href="../cart/cart.html" class="flex items-center justify-center gap-2 rounded-xl h-11 px-5 text-sm font-semibold bg-gradient-to-r from-primary to-blue-600 text-white hover:from-primary/90 hover:to-blue-500 transition-all hover:scale-105 shadow-lg shadow-primary/30">
+                  <span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+                  Thêm vào giỏ
+                </a>
+              </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="shop-product-card group relative flex flex-col overflow-hidden rounded-2xl border border-gray-200/50 border-blue-200/50 bg-white/50 bg-white/80 backdrop-blur-sm transition-all hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10 fade-on-scroll stagger-item">
+              <div class="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-gray-50 to-gray-100">
+                <img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Open textbooks and a laptop on a desk in a library setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5L3CchhA5QARkUGCnhLsCj8x3mL0GMoyaAStb7B7oL7p3ZcsxgHWG25bDWXBr17CD6GzxWd12nOmScKQVtibKC_rgF-yJIm1t7prdwDMKD2wt2yybIk-BZjgUjrOyJuyzxDDzyqEfTYJGE6rA9GWUW-7aJv66hVK7UEmz8yx2Z2EPzirRtaDxp-wQKc-yVnFshJkDWilekYkjjnHnHY-Pmi-jN0vH1SpXeT4zRi1XK0jQqG8nDtKcAlWfVTGw1B2hKvxDRydrdFVF"/>
+                <div class="absolute top-3 left-3">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/90 backdrop-blur-sm text-white text-xs font-bold">
+                    <span class="material-symbols-outlined text-sm">star</span>
+                    4.7
+                  </span>
+                </div>
+                <div class="absolute top-3 right-3">
+                  <button class="p-2 rounded-full bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm hover:bg-white dark:hover:bg-gray-700 transition-colors opacity-0 group-hover:opacity-100">
+                    <span class="material-symbols-outlined text-lg">favorite</span>
+                  </button>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-white/90 dark:from-gray-900/90 via-white/20 dark:via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex items-center gap-2 mb-2">
+                  <span class="px-2 py-0.5 rounded-md bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-400 text-xs font-semibold">Giáo dục</span>
+                </div>
+                <h4 class="font-bold text-lg text-gray-900 text-gray-900 mb-2 group-hover:text-primary transition-colors">Landing Page Giáo dục</h4>
+                <p class="text-sm text-gray-600 text-gray-600 mb-3 line-clamp-2">Thiết kế hiện đại cho các tổ chức giáo dục với tính năng đăng ký khóa học.</p>
+                <div class="flex items-center justify-between mt-auto">
+                  <div>
+                    <p class="text-2xl font-black text-primary mb-1">900.000đ</p>
+                  </div>
+                  <div class="flex items-center gap-1 text-yellow-400">
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                  </div>
+                </div>
+              </div>
+              <div class="absolute inset-0 bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 gap-3 px-4">
+                <a href="../product/product.html" class="flex items-center justify-center gap-2 rounded-xl h-11 px-5 text-sm font-semibold bg-white dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 transition-all hover:scale-105 shadow-lg">
+                  <span class="material-symbols-outlined text-lg">visibility</span>
+                  Xem chi tiết
+                </a>
+                <a href="../cart/cart.html" class="flex items-center justify-center gap-2 rounded-xl h-11 px-5 text-sm font-semibold bg-gradient-to-r from-primary to-blue-600 text-white hover:from-primary/90 hover:to-blue-500 transition-all hover:scale-105 shadow-lg shadow-primary/30">
+                  <span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+                  Thêm vào giỏ
+                </a>
+              </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="shop-product-card group relative flex flex-col overflow-hidden rounded-2xl border border-gray-200/50 border-blue-200/50 bg-white/50 bg-white/80 backdrop-blur-sm transition-all hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10 fade-on-scroll stagger-item">
+              <div class="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-gray-50 to-gray-100">
+                <img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Calculator, pen, and financial charts on a wooden desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqNid_YqWVFnQIOGDHU5vJNzY1SIZZApWHd-ULD-0BfgyHNk-DcHdZdl7l3AT68f3qI2yUd7T1YWUVyjh4hIHxpp54ks04RuFJcTKvlKx0arXeEexjqCp87T7Z4AprqSfFPcJkf6HK1RZhVHzqTzgGlPk0HN5UcqpNxDxrD5u691wKtqBi5HMTpJrqWCbVXmurYnIVKawwbo_1WHwC9kjaYQXahCusdCOnmk8GxKvu74brQVNSjQCEu2PrRbJdipF72FofS7RgVUBX"/>
+                <div class="absolute top-3 left-3">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/90 backdrop-blur-sm text-white text-xs font-bold">
+                    <span class="material-symbols-outlined text-sm">star</span>
+                    5.0
+                  </span>
+                </div>
+                <div class="absolute top-3 right-3">
+                  <button class="p-2 rounded-full bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm hover:bg-white dark:hover:bg-gray-700 transition-colors opacity-0 group-hover:opacity-100">
+                    <span class="material-symbols-outlined text-lg">favorite</span>
+                  </button>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-white/90 dark:from-gray-900/90 via-white/20 dark:via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex items-center gap-2 mb-2">
+                  <span class="px-2 py-0.5 rounded-md bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-400 text-xs font-semibold">Tài chính</span>
+                  <span class="px-2 py-0.5 rounded-md bg-purple-500/10 dark:bg-purple-500/20 text-purple-500 dark:text-purple-400 text-xs font-semibold">Premium</span>
+                </div>
+                <h4 class="font-bold text-lg text-gray-900 text-gray-900 mb-2 group-hover:text-primary transition-colors">Landing Page Tài chính</h4>
+                <p class="text-sm text-gray-600 text-gray-600 mb-3 line-clamp-2">Thiết kế chuyên nghiệp cho dịch vụ tài chính với bảng giá và tính năng so sánh.</p>
+                <div class="flex items-center justify-between mt-auto">
+                  <div>
+                    <p class="text-2xl font-black text-primary mb-1">2.000.000đ</p>
+                  </div>
+                  <div class="flex items-center gap-1 text-yellow-400">
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                  </div>
+                </div>
+              </div>
+              <div class="absolute inset-0 bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 gap-3 px-4">
+                <a href="../product/product.html" class="flex items-center justify-center gap-2 rounded-xl h-11 px-5 text-sm font-semibold bg-white dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 transition-all hover:scale-105 shadow-lg">
+                  <span class="material-symbols-outlined text-lg">visibility</span>
+                  Xem chi tiết
+                </a>
+                <a href="../cart/cart.html" class="flex items-center justify-center gap-2 rounded-xl h-11 px-5 text-sm font-semibold bg-gradient-to-r from-primary to-blue-600 text-white hover:from-primary/90 hover:to-blue-500 transition-all hover:scale-105 shadow-lg shadow-primary/30">
+                  <span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+                  Thêm vào giỏ
+                </a>
+              </div>
+            </div>
+
+            <!-- Product Card 5 -->
+            <div class="shop-product-card group relative flex flex-col overflow-hidden rounded-2xl border border-gray-200/50 border-blue-200/50 bg-white/50 bg-white/80 backdrop-blur-sm transition-all hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10 fade-on-scroll stagger-item">
+              <div class="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-gray-50 to-gray-100">
+                <img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A developer working on a laptop with code on the screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqw1W7rUKASEd26slwVmWDtYJ6forPy0d9CAFolvZgFMolHf2l6U8hNQsN6XPI2soJ4H-bCeICibrGTpHcKV5yLIHBTyJ10e9GnLvuWwp077OpfzQoUoLyRvcvA_xUMwHQVTrA60RqlKv1OKoeSdjiYlFwTTg70QGLOE7cRWhq766g-n48gsOJpXxPnYt2YRl_CXPHoKeGzZGtp-r8-by7-iJ7ThVH2n1XxvCGZLvoJJeePmTD1Rux0wiR3BYG8I7KXvxmvZ1sx7Ux"/>
+                <div class="absolute top-3 left-3">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/90 backdrop-blur-sm text-white text-xs font-bold">
+                    <span class="material-symbols-outlined text-sm">star</span>
+                    4.9
+                  </span>
+                </div>
+                <div class="absolute top-3 right-3">
+                  <button class="p-2 rounded-full bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm hover:bg-white dark:hover:bg-gray-700 transition-colors opacity-0 group-hover:opacity-100">
+                    <span class="material-symbols-outlined text-lg">favorite</span>
+                  </button>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-white/90 dark:from-gray-900/90 via-white/20 dark:via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex items-center gap-2 mb-2">
+                  <span class="px-2 py-0.5 rounded-md bg-primary/10 text-primary text-xs font-semibold">Công nghệ</span>
+                  <span class="px-2 py-0.5 rounded-md bg-green-500/10 text-green-500 text-xs font-semibold">Bán chạy</span>
+                </div>
+                <h4 class="font-bold text-lg text-gray-900 text-gray-900 mb-2 group-hover:text-primary transition-colors">Landing Page Công nghệ</h4>
+                <p class="text-sm text-gray-600 text-gray-600 mb-3 line-clamp-2">Thiết kế hiện đại cho công ty công nghệ với showcase sản phẩm và tính năng.</p>
+                <div class="flex items-center justify-between mt-auto">
+                  <div>
+                    <p class="text-2xl font-black text-primary mb-1">1.800.000đ</p>
+                  </div>
+                  <div class="flex items-center gap-1 text-yellow-400">
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                  </div>
+                </div>
+              </div>
+              <div class="absolute inset-0 bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 gap-3 px-4">
+                <a href="../product/product.html" class="flex items-center justify-center gap-2 rounded-xl h-11 px-5 text-sm font-semibold bg-white dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 transition-all hover:scale-105 shadow-lg">
+                  <span class="material-symbols-outlined text-lg">visibility</span>
+                  Xem chi tiết
+                </a>
+                <a href="../cart/cart.html" class="flex items-center justify-center gap-2 rounded-xl h-11 px-5 text-sm font-semibold bg-gradient-to-r from-primary to-blue-600 text-white hover:from-primary/90 hover:to-blue-500 transition-all hover:scale-105 shadow-lg shadow-primary/30">
+                  <span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+                  Thêm vào giỏ
+                </a>
+              </div>
+            </div>
+
+            <!-- Product Card 6 -->
+            <div class="shop-product-card group relative flex flex-col overflow-hidden rounded-2xl border border-gray-200/50 border-blue-200/50 bg-white/50 bg-white/80 backdrop-blur-sm transition-all hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10 fade-on-scroll stagger-item">
+              <div class="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-gray-50 to-gray-100">
+                <img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Hands exchanging currency notes, symbolizing a financial transaction" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCszxS6UCe0inq_StVCB4TdiH7UUWymiuUUzZCfwCT_237oEGkednBt0Q---BftSILVccp0vR2XveQejheLbaz66c0vj6Y4aVXJDfS6JoJZYUJnyxQBZzGz1voGiEBvjKzAn2_YvszunYT8buA8vfRWAhvCTuPlZcJXk_APsySkOVG2rYlDvAKg9v9Na1M7e6cLUEG7J27mc82JV14ymJDK9FrFJa1T7MdBW7FQnI9Ew1rZMNLyaxYxb-k0O9E40IH3aduKv3zf7lpk"/>
+                <div class="absolute top-3 left-3">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/90 backdrop-blur-sm text-white text-xs font-bold">
+                    <span class="material-symbols-outlined text-sm">star</span>
+                    4.8
+                  </span>
+                </div>
+                <div class="absolute top-3 right-3">
+                  <button class="p-2 rounded-full bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm hover:bg-white dark:hover:bg-gray-700 transition-colors opacity-0 group-hover:opacity-100">
+                    <span class="material-symbols-outlined text-lg">favorite</span>
+                  </button>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-white/90 dark:from-gray-900/90 via-white/20 dark:via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex items-center gap-2 mb-2">
+                  <span class="px-2 py-0.5 rounded-md bg-primary/10 dark:bg-primary/20 text-primary dark:text-blue-400 text-xs font-semibold">Tài chính</span>
+                  <span class="px-2 py-0.5 rounded-md bg-purple-500/10 dark:bg-purple-500/20 text-purple-500 dark:text-purple-400 text-xs font-semibold">Premium</span>
+                </div>
+                <h4 class="font-bold text-lg text-gray-900 text-gray-900 mb-2 group-hover:text-primary transition-colors">Landing Page Vay vốn</h4>
+                <p class="text-sm text-gray-600 text-gray-600 mb-3 line-clamp-2">Thiết kế chuyên nghiệp cho dịch vụ vay vốn với form đăng ký và tính toán lãi suất.</p>
+                <div class="flex items-center justify-between mt-auto">
+                  <div>
+                    <p class="text-2xl font-black text-primary mb-1">2.500.000đ</p>
+                  </div>
+                  <div class="flex items-center gap-1 text-yellow-400">
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                    <span class="material-symbols-outlined text-sm fill-current">star</span>
+                  </div>
+                </div>
+              </div>
+              <div class="absolute inset-0 bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 gap-3 px-4">
+                <a href="../product/product.html" class="flex items-center justify-center gap-2 rounded-xl h-11 px-5 text-sm font-semibold bg-white dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 transition-all hover:scale-105 shadow-lg">
+                  <span class="material-symbols-outlined text-lg">visibility</span>
+                  Xem chi tiết
+                </a>
+                <a href="../cart/cart.html" class="flex items-center justify-center gap-2 rounded-xl h-11 px-5 text-sm font-semibold bg-gradient-to-r from-primary to-blue-600 text-white hover:from-primary/90 hover:to-blue-500 transition-all hover:scale-105 shadow-lg shadow-primary/30">
+                  <span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+                  Thêm vào giỏ
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pagination -->
+          <nav class="mt-12 flex items-center justify-center gap-2">
+            <a class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/50 bg-white/80 text-gray-500 text-gray-600 hover:bg-primary hover:text-white transition-all hover:scale-105" href="#">
+              <span class="material-symbols-outlined text-xl">chevron_left</span>
+            </a>
+            <a class="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-r from-primary to-blue-600 text-white font-bold shadow-lg shadow-primary/20" href="#">1</a>
+            <a class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/50 bg-white/80 text-gray-700 text-gray-700 hover:bg-primary/10 hover:text-primary transition-all hover:scale-105" href="#">2</a>
+            <a class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/50 bg-white/80 text-gray-700 text-gray-700 hover:bg-primary/10 hover:text-primary transition-all hover:scale-105" href="#">3</a>
+            <span class="flex h-11 w-11 items-center justify-center text-gray-500">...</span>
+            <a class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/50 bg-white/80 text-gray-700 text-gray-700 hover:bg-primary/10 hover:text-primary transition-all hover:scale-105" href="#">8</a>
+            <a class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/50 bg-white/80 text-gray-500 text-gray-600 hover:bg-primary hover:text-white transition-all hover:scale-105" href="#">
+              <span class="material-symbols-outlined text-xl">chevron_right</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+  </div>
+  
+  <!-- Components Loader - Load at end of body -->
+  <script src="../../assets/js/components.js"></script>
+</body>
+</html>

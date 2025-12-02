@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Đăng nhập - Landing Forge</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg"/>
+  <link rel="alternate icon" href="../../favicon.ico"/>
+  <link rel="apple-touch-icon" href="../../favicon.svg"/>
+  <!-- External CSS -->
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <link href="../../assets/css/main.css" rel="stylesheet"/>
+  <link href="../../assets/css/auth.css" rel="stylesheet"/>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Tailwind Config -->
+  <script src="../../assets/js/tailwind-config.js"></script>
+  
+  <!-- Common Animations -->
+  <script src="../../assets/js/animations.js"></script>
+  
+  <!-- Page Specific JS -->
+  <script src="../../assets/js/auth.js"></script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display page-transition">
+  <div class="auth-container min-h-screen flex items-center justify-center px-4 py-12">
+    <div class="auth-card w-full max-w-md">
+      <!-- Logo -->
+      <div class="flex justify-center mb-8">
+        <a href="../../index.html" class="flex items-center gap-3 text-white">
+          <div class="size-10 text-primary">
+            <svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+              <path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill-rule="evenodd"></path>
+              <path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill-rule="evenodd"></path>
+            </svg>
+          </div>
+          <h1 class="text-2xl font-bold">Landing Forge</h1>
+        </a>
+      </div>
+
+      <!-- Tabs -->
+      <div class="auth-tabs flex gap-2 mb-8 bg-gray-800/50 dark:bg-gray-800/30 rounded-lg p-1">
+        <button class="auth-tab active flex-1 py-3 px-4 rounded-md text-sm font-semibold transition-all" data-tab="login">
+          Đăng nhập
+        </button>
+        <button class="auth-tab flex-1 py-3 px-4 rounded-md text-sm font-semibold transition-all" data-tab="register">
+          Đăng ký
+        </button>
+      </div>
+
+      <!-- Login Form -->
+      <div id="login-form" class="auth-form">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl font-bold text-white mb-2">Chào mừng trở lại!</h2>
+          <p class="text-gray-400 text-sm">Đăng nhập để tiếp tục khám phá</p>
+        </div>
+
+        <!-- Social Login -->
+        <div class="flex flex-col gap-3 mb-6">
+          <button class="social-btn google-btn flex items-center justify-center gap-3 h-12 px-4 rounded-lg border border-gray-700 bg-white/5 hover:bg-white/10 text-white transition-all">
+            <svg class="size-5" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+              <path d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z" fill="#FFC107"></path>
+              <path d="M6.306,14.691l6.571,4.819C14.655,15.108,18.961,12,24,12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C16.318,4,9.656,8.337,6.306,14.691z" fill="#FF3D00"></path>
+              <path d="M24,44c5.166,0,9.86-1.977,13.409-5.192l-6.19-5.238C29.211,35.091,26.715,36,24,36c-5.222,0-9.617-3.276-11.283-7.942l-6.522,5.025C9.505,39.556,16.227,44,24,44z" fill="#4CAF50"></path>
+              <path d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.574l6.19,5.238C42.01,35.638,44,30.138,44,24C44,22.659,43.862,21.35,43.611,20.083z" fill="#1976D2"></path>
+            </svg>
+            <span>Tiếp tục với Google</span>
+          </button>
+          <button class="social-btn facebook-btn flex items-center justify-center gap-3 h-12 px-4 rounded-lg border border-gray-700 bg-[#1877F2]/20 hover:bg-[#1877F2]/30 text-white transition-all">
+            <svg class="size-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"></path>
+            </svg>
+            <span>Tiếp tục với Facebook</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-4 my-6">
+          <hr class="flex-1 border-gray-700"/>
+          <p class="text-gray-400 text-xs">hoặc</p>
+          <hr class="flex-1 border-gray-700"/>
+        </div>
+
+        <!-- Login Form Fields -->
+        <form class="flex flex-col gap-5">
+          <div class="form-group">
+            <label class="form-label text-white text-sm font-medium mb-2 block">Email</label>
+            <input class="form-input w-full h-12 px-4 rounded-lg bg-gray-800/50 border border-gray-700 text-white placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all" placeholder="your@email.com" type="email" required/>
+          </div>
+          <div class="form-group">
+            <label class="form-label text-white text-sm font-medium mb-2 block">Mật khẩu</label>
+            <div class="relative">
+              <input id="login-password" class="form-input w-full h-12 px-4 pr-12 rounded-lg bg-gray-800/50 border border-gray-700 text-white placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all" placeholder="••••••••" type="password" required/>
+              <button type="button" class="password-toggle absolute right-4 top-1/2 -translate-y-1/2 text-gray-500 hover:text-gray-300 transition-colors" data-target="login-password">
+                <span class="material-symbols-outlined text-xl">visibility</span>
+              </button>
+            </div>
+          </div>
+          <div class="flex items-center justify-between">
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input type="checkbox" class="rounded border-gray-600 bg-gray-800 text-primary focus:ring-primary/50"/>
+              <span class="text-sm text-gray-400">Ghi nhớ đăng nhập</span>
+            </label>
+            <a href="#" class="text-sm text-primary hover:underline">Quên mật khẩu?</a>
+          </div>
+          <button type="submit" class="auth-submit-btn w-full h-12 px-4 rounded-lg bg-primary text-white font-semibold hover:bg-primary/90 transition-all mt-2 ripple">
+            Đăng nhập
+          </button>
+        </form>
+      </div>
+
+      <!-- Register Form -->
+      <div id="register-form" class="auth-form hidden">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl font-bold text-white mb-2">Tạo tài khoản mới</h2>
+          <p class="text-gray-400 text-sm">Bắt đầu hành trình của bạn ngay hôm nay</p>
+        </div>
+
+        <!-- Social Login -->
+        <div class="flex flex-col gap-3 mb-6">
+          <button class="social-btn google-btn flex items-center justify-center gap-3 h-12 px-4 rounded-lg border border-gray-700 bg-white/5 hover:bg-white/10 text-white transition-all">
+            <svg class="size-5" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+              <path d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z" fill="#FFC107"></path>
+              <path d="M6.306,14.691l6.571,4.819C14.655,15.108,18.961,12,24,12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C16.318,4,9.656,8.337,6.306,14.691z" fill="#FF3D00"></path>
+              <path d="M24,44c5.166,0,9.86-1.977,13.409-5.192l-6.19-5.238C29.211,35.091,26.715,36,24,36c-5.222,0-9.617-3.276-11.283-7.942l-6.522,5.025C9.505,39.556,16.227,44,24,44z" fill="#4CAF50"></path>
+              <path d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.574l6.19,5.238C42.01,35.638,44,30.138,44,24C44,22.659,43.862,21.35,43.611,20.083z" fill="#1976D2"></path>
+            </svg>
+            <span>Tiếp tục với Google</span>
+          </button>
+          <button class="social-btn facebook-btn flex items-center justify-center gap-3 h-12 px-4 rounded-lg border border-gray-700 bg-[#1877F2]/20 hover:bg-[#1877F2]/30 text-white transition-all">
+            <svg class="size-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"></path>
+            </svg>
+            <span>Tiếp tục với Facebook</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-4 my-6">
+          <hr class="flex-1 border-gray-700"/>
+          <p class="text-gray-400 text-xs">hoặc</p>
+          <hr class="flex-1 border-gray-700"/>
+        </div>
+
+        <!-- Register Form Fields -->
+        <form class="flex flex-col gap-5">
+          <div class="form-group">
+            <label class="form-label text-white text-sm font-medium mb-2 block">Họ và tên</label>
+            <input class="form-input w-full h-12 px-4 rounded-lg bg-gray-800/50 border border-gray-700 text-white placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all" placeholder="Nguyễn Văn A" type="text" required/>
+          </div>
+          <div class="form-group">
+            <label class="form-label text-white text-sm font-medium mb-2 block">Email</label>
+            <input class="form-input w-full h-12 px-4 rounded-lg bg-gray-800/50 border border-gray-700 text-white placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all" placeholder="your@email.com" type="email" required/>
+          </div>
+          <div class="form-group">
+            <label class="form-label text-white text-sm font-medium mb-2 block">Mật khẩu</label>
+            <div class="relative">
+              <input id="register-password" class="form-input w-full h-12 px-4 pr-12 rounded-lg bg-gray-800/50 border border-gray-700 text-white placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all" placeholder="••••••••" type="password" required/>
+              <button type="button" class="password-toggle absolute right-4 top-1/2 -translate-y-1/2 text-gray-500 hover:text-gray-300 transition-colors" data-target="register-password">
+                <span class="material-symbols-outlined text-xl">visibility</span>
+              </button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label text-white text-sm font-medium mb-2 block">Xác nhận mật khẩu</label>
+            <div class="relative">
+              <input id="register-confirm-password" class="form-input w-full h-12 px-4 pr-12 rounded-lg bg-gray-800/50 border border-gray-700 text-white placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all" placeholder="••••••••" type="password" required/>
+              <button type="button" class="password-toggle absolute right-4 top-1/2 -translate-y-1/2 text-gray-500 hover:text-gray-300 transition-colors" data-target="register-confirm-password">
+                <span class="material-symbols-outlined text-xl">visibility</span>
+              </button>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <input type="checkbox" id="terms" class="mt-1 rounded border-gray-600 bg-gray-800 text-primary focus:ring-primary/50" required/>
+            <label for="terms" class="text-sm text-gray-400 leading-relaxed">
+              Tôi đồng ý với
+              <a href="../terms/terms.html" class="text-primary hover:underline">Điều khoản dịch vụ</a> và
+              <a href="../privacy/privacy.html" class="text-primary hover:underline">Chính sách bảo mật</a>
+            </label>
+          </div>
+          <button type="submit" class="auth-submit-btn w-full h-12 px-4 rounded-lg bg-primary text-white font-semibold hover:bg-primary/90 transition-all mt-2 ripple">
+            Tạo tài khoản
+          </button>
+        </form>
+      </div>
+
+      <!-- Back to Home -->
+      <div class="text-center mt-6">
+        <a href="../../index.html" class="text-sm text-gray-400 hover:text-primary transition-colors inline-flex items-center gap-2">
+          <span class="material-symbols-outlined text-lg">arrow_back</span>
+          <span>Quay về trang chủ</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

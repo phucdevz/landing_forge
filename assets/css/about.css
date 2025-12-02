@@ -1,0 +1,246 @@
+/* About Page Specific Styles */
+
+/* Hero Section */
+.about-hero {
+  background: linear-gradient(135deg, rgba(19, 127, 236, 0.05) 0%, rgba(59, 130, 246, 0.03) 50%, rgba(96, 165, 250, 0.05) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.dark .about-hero {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.8) 0%, rgba(30, 41, 59, 0.9) 50%, rgba(15, 23, 42, 0.8) 100%);
+}
+
+.about-hero-background {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    radial-gradient(circle at 20% 30%, rgba(19, 127, 236, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(59, 130, 246, 0.08) 0%, transparent 50%);
+  animation: pulse 8s ease-in-out infinite;
+}
+
+.dark .about-hero-background {
+  background-image: 
+    radial-gradient(circle at 20% 30%, rgba(59, 130, 246, 0.2) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(96, 165, 250, 0.15) 0%, transparent 50%);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* Value Cards */
+.about-value-card {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.about-value-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(19, 127, 236, 0.05) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.about-value-card:hover::before {
+  opacity: 1;
+}
+
+.about-value-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 
+    0 20px 40px rgba(19, 127, 236, 0.15),
+    0 0 0 1px rgba(19, 127, 236, 0.2);
+}
+
+.dark .about-value-card:hover {
+  box-shadow: 
+    0 20px 40px rgba(19, 127, 236, 0.25),
+    0 0 0 1px rgba(19, 127, 236, 0.4);
+}
+
+.about-value-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Timeline Styles */
+.about-hero .animate-gradient {
+  animation: animate-gradient 3s ease infinite;
+}
+
+@keyframes animate-gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Team Cards */
+.about-team-card {
+  position: relative;
+  overflow: visible;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.about-team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 
+    0 20px 40px rgba(19, 127, 236, 0.15),
+    0 0 0 1px rgba(19, 127, 236, 0.2);
+}
+
+.dark .about-team-card:hover {
+  box-shadow: 
+    0 20px 40px rgba(19, 127, 236, 0.25),
+    0 0 0 1px rgba(19, 127, 236, 0.4);
+}
+
+.about-team-card img {
+  transition: all 0.4s ease;
+}
+
+.about-team-card:hover img {
+  border-color: rgba(19, 127, 236, 0.3);
+}
+
+/* Timeline Items */
+.about-hero .relative.flex.gap-8 {
+  position: relative;
+}
+
+.about-hero .relative.flex.gap-8::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, rgba(19, 127, 236, 0.3), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.about-hero .relative.flex.gap-8:hover::before {
+  opacity: 1;
+}
+
+/* Enhanced Image Effects */
+.about-hero img {
+  transition: transform 0.5s ease;
+}
+
+.about-hero:hover img {
+  transform: scale(1.02);
+}
+
+/* Stats Section */
+section[class*="bg-gradient-to-br"] {
+  position: relative;
+}
+
+section[class*="bg-gradient-to-br"]::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(circle at 20% 50%, rgba(19, 127, 236, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 50%, rgba(59, 130, 246, 0.08) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+/* CTA Section Enhancements */
+section[class*="rounded-3xl"] {
+  position: relative;
+  overflow: hidden;
+}
+
+section[class*="rounded-3xl"]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(19, 127, 236, 0.1) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+}
+
+section[class*="rounded-3xl"]:hover::after {
+  opacity: 1;
+}
+
+/* Icon Animations */
+.about-value-card .material-symbols-outlined,
+.about-team-card .material-symbols-outlined {
+  transition: transform 0.3s ease;
+}
+
+.about-value-card:hover .material-symbols-outlined,
+.about-team-card:hover .material-symbols-outlined {
+  transform: rotate(5deg) scale(1.1);
+}
+
+/* Stagger Animation */
+.stagger-item:nth-child(1) { animation-delay: 0.1s; }
+.stagger-item:nth-child(2) { animation-delay: 0.2s; }
+.stagger-item:nth-child(3) { animation-delay: 0.3s; }
+.stagger-item:nth-child(4) { animation-delay: 0.4s; }
+.stagger-item:nth-child(5) { animation-delay: 0.5s; }
+.stagger-item:nth-child(6) { animation-delay: 0.6s; }
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 3rem 0;
+  }
+  
+  .about-value-card,
+  .about-team-card {
+    margin-bottom: 1rem;
+  }
+  
+  .about-hero .relative.flex.gap-8 {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .about-hero .relative.flex.gap-8 > div:first-child {
+    align-self: flex-start;
+  }
+}
+
+/* Loading States */
+.about-value-card.loading,
+.about-team-card.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Text Reveal Animation */
+.text-reveal {
+  animation: textReveal 1s ease-out forwards;
+}
+
+@keyframes textReveal {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

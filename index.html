@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Landing Forge - Trang chủ</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+  <link rel="alternate icon" href="favicon.ico"/>
+  <link rel="apple-touch-icon" href="favicon.svg"/>
+  <!-- External CSS -->
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800;900&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+  <link href="assets/css/main.css" rel="stylesheet"/>
+  <link href="assets/css/index.css" rel="stylesheet"/>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Tailwind Config -->
+  <script src="assets/js/tailwind-config.js"></script>
+  
+  <!-- Common Animations -->
+  <script src="assets/js/animations.js"></script>
+  
+  <!-- Page Specific JS -->
+  <script src="assets/js/index.js"></script>
+  
+  <!-- Components Loader -->
+  <script src="assets/js/components.js"></script>
+  
+  <!-- Dark Mode Handler - Load after components to ensure header is ready -->
+  <script src="assets/js/dark-mode.js"></script>
+</head>
+<body class="font-display bg-white dark:bg-gray-900 page-transition">
+  <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-section relative w-full min-h-[95vh] flex items-center justify-center overflow-hidden">
+      <!-- Animated Background Elements -->
+      <div class="hero-background absolute inset-0"></div>
+      <div class="hero-gradient absolute inset-0"></div>
+      <div class="hero-pattern absolute inset-0 opacity-30"></div>
+      <div class="hero-shapes absolute inset-0">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+      </div>
+      
+      <!-- Content -->
+      <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="text-center max-w-5xl mx-auto">
+          <!-- Badge -->
+          <div class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm border border-primary/30 dark:border-primary/50 mb-8 fade-on-scroll shadow-lg shadow-primary/10">
+            <span class="text-2xl animate-pulse">✨</span>
+            <span class="text-primary dark:text-blue-400 text-sm font-bold">Hơn 1000+ mẫu landing page chuyên nghiệp</span>
+          </div>
+          
+          <!-- Main Heading -->
+          <h1 class="text-gray-900 dark:text-white text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-black leading-[1.1] tracking-tight mb-8 text-reveal">
+            <span class="block mb-2">Landing Page</span>
+            <span class="block bg-gradient-to-r from-primary via-blue-500 via-cyan-500 to-primary bg-clip-text text-transparent bg-[length:200%_auto] animate-gradient">
+              Chuyên Nghiệp
+            </span>
+            <span class="block mt-2 text-4xl sm:text-5xl lg:text-6xl xl:text-7xl dark:text-white">Cho Mọi Ngành Nghề</span>
+          </h1>
+          
+          <!-- Description -->
+          <p class="text-gray-700 dark:text-gray-300 text-lg sm:text-xl lg:text-2xl leading-relaxed max-w-3xl mx-auto mb-10 text-reveal font-medium">
+            Khám phá kho mã nguồn landing page đa dạng, tối ưu SEO và dễ dàng tùy chỉnh. 
+            <span class="text-primary font-semibold">Tăng tỷ lệ chuyển đổi</span> và đạt mục tiêu kinh doanh nhanh chóng.
+          </p>
+          
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16 fade-on-scroll">
+            <a href="pages/shop/shop.html" class="group relative flex items-center justify-center gap-3 min-w-[220px] h-16 px-10 rounded-2xl bg-gradient-to-r from-primary to-blue-600 text-white text-lg font-bold hover:from-primary/90 hover:to-blue-500 transition-all hover:scale-105 hover:shadow-2xl hover:shadow-primary/50 ripple overflow-hidden">
+              <span class="relative z-10">Khám phá ngay</span>
+              <span class="material-symbols-outlined text-2xl transition-transform group-hover:translate-x-1 relative z-10">arrow_forward</span>
+              <div class="absolute inset-0 bg-gradient-to-r from-primary via-blue-500 to-primary opacity-0 group-hover:opacity-100 transition-opacity animate-shimmer"></div>
+            </a>
+            <a href="pages/services/services.html" class="group flex items-center justify-center gap-3 min-w-[220px] h-16 px-10 rounded-2xl bg-white/80 dark:bg-gray-800/80 backdrop-blur-md border-2 border-primary/30 dark:border-primary/50 text-primary dark:text-blue-400 text-lg font-semibold hover:bg-white dark:hover:bg-gray-800 hover:border-primary dark:hover:border-primary transition-all hover:scale-105 shadow-lg">
+              <span class="material-symbols-outlined text-xl">chat</span>
+              <span>Tư vấn miễn phí</span>
+            </a>
+          </div>
+          
+          <!-- Stats -->
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 max-w-4xl mx-auto fade-on-scroll">
+            <div class="group relative p-6 rounded-2xl bg-white/80 dark:bg-gray-900/50 backdrop-blur-sm border border-blue-200/50 dark:border-gray-800/50 hover:border-primary/50 transition-all hover:scale-105 shadow-md hover:shadow-xl">
+              <div class="text-4xl sm:text-5xl font-black bg-gradient-to-br from-primary to-blue-500 bg-clip-text text-transparent mb-2">1000+</div>
+              <div class="text-sm text-gray-600 dark:text-gray-400 font-medium">Mẫu Landing Page</div>
+              <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            </div>
+            <div class="group relative p-6 rounded-2xl bg-white/80 dark:bg-gray-900/50 backdrop-blur-sm border border-blue-200/50 dark:border-gray-800/50 hover:border-primary/50 transition-all hover:scale-105 shadow-md hover:shadow-xl">
+              <div class="text-4xl sm:text-5xl font-black bg-gradient-to-br from-primary to-blue-500 bg-clip-text text-transparent mb-2">50+</div>
+              <div class="text-sm text-gray-600 dark:text-gray-400 font-medium">Ngành Nghề</div>
+              <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            </div>
+            <div class="group relative p-6 rounded-2xl bg-white/80 dark:bg-gray-900/50 backdrop-blur-sm border border-blue-200/50 dark:border-gray-800/50 hover:border-primary/50 transition-all hover:scale-105 shadow-md hover:shadow-xl">
+              <div class="text-4xl sm:text-5xl font-black bg-gradient-to-br from-primary to-blue-500 bg-clip-text text-transparent mb-2">5000+</div>
+              <div class="text-sm text-gray-600 dark:text-gray-400 font-medium">Khách Hàng</div>
+              <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            </div>
+            <div class="group relative p-6 rounded-2xl bg-white/80 dark:bg-gray-900/50 backdrop-blur-sm border border-blue-200/50 dark:border-gray-800/50 hover:border-primary/50 transition-all hover:scale-105 shadow-md hover:shadow-xl">
+              <div class="text-4xl sm:text-5xl font-black bg-gradient-to-br from-primary to-blue-500 bg-clip-text text-transparent mb-2">98%</div>
+              <div class="text-sm text-gray-600 dark:text-gray-400 font-medium">Hài Lòng</div>
+              <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Scroll Indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 fade-on-scroll">
+        <div class="flex flex-col items-center gap-2 text-gray-600 dark:text-gray-400">
+          <span class="text-xs font-medium">Cuộn để xem thêm</span>
+          <div class="w-6 h-10 rounded-full border-2 border-primary/30 dark:border-primary/50 flex items-start justify-center p-2">
+            <div class="w-1.5 h-1.5 rounded-full bg-primary animate-bounce"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-white dark:bg-gray-900">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16 fade-on-scroll">
+          <h2 class="text-gray-900 dark:text-white text-4xl sm:text-5xl font-black leading-tight tracking-tight mb-4 text-reveal">
+            Tại sao chọn <span class="text-primary">Landing Forge?</span>
+          </h2>
+          <p class="text-gray-700 dark:text-gray-300 text-lg max-w-2xl mx-auto text-reveal">
+            Chúng tôi cung cấp các giải pháp landing page chất lượng cao, giúp bạn tiết kiệm thời gian, tối ưu hóa tỷ lệ chuyển đổi và đạt được mục tiêu kinh doanh một cách hiệu quả.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="feature-card group p-8 rounded-2xl border border-blue-200/50 dark:border-gray-800/50 bg-white dark:bg-gray-900/50 hover:border-primary/50 transition-all fade-on-scroll shadow-md hover:shadow-xl">
+            <div class="w-14 h-14 rounded-xl bg-blue-50 dark:bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-blue-100 dark:group-hover:bg-primary/20 transition-colors">
+              <span class="material-symbols-outlined text-primary text-3xl">settings</span>
+            </div>
+            <h3 class="text-gray-900 dark:text-white text-xl font-bold mb-3">Dễ Tùy Chỉnh</h3>
+            <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">Mã nguồn sạch, cấu trúc rõ ràng giúp bạn dễ dàng thay đổi nội dung và hình ảnh theo ý muốn.</p>
+          </div>
+          <div class="feature-card group p-8 rounded-2xl border border-blue-200/50 bg-white hover:border-primary/50 transition-all fade-on-scroll shadow-md hover:shadow-xl">
+            <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center mb-6 group-hover:bg-blue-100 transition-colors">
+              <span class="material-symbols-outlined text-primary text-3xl">trending_up</span>
+            </div>
+            <h3 class="text-gray-900 text-xl font-bold mb-3">Chuẩn SEO</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">Tối ưu hóa các yếu tố on-page để đạt thứ hạng cao trên các công cụ tìm kiếm, tăng lượng truy cập tự nhiên.</p>
+          </div>
+          <div class="feature-card group p-8 rounded-2xl border border-blue-200/50 bg-white hover:border-primary/50 transition-all fade-on-scroll shadow-md hover:shadow-xl">
+            <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center mb-6 group-hover:bg-blue-100 transition-colors">
+              <span class="material-symbols-outlined text-primary text-3xl">speed</span>
+            </div>
+            <h3 class="text-gray-900 text-xl font-bold mb-3">Tốc Độ Cao</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">Tối ưu hóa hình ảnh và code để đảm bảo trang của bạn tải nhanh chóng, giữ chân khách hàng tốt hơn.</p>
+          </div>
+          <div class="feature-card group p-8 rounded-2xl border border-blue-200/50 bg-white hover:border-primary/50 transition-all fade-on-scroll shadow-md hover:shadow-xl">
+            <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center mb-6 group-hover:bg-blue-100 transition-colors">
+              <span class="material-symbols-outlined text-primary text-3xl">support_agent</span>
+            </div>
+            <h3 class="text-gray-900 text-xl font-bold mb-3">Hỗ Trợ Tận Tình</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">Đội ngũ của chúng tôi luôn sẵn sàng hỗ trợ bạn trong quá trình cài đặt và sử dụng 24/7.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white dark:from-gray-900 to-blue-50/30 dark:to-gray-900">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16 fade-on-scroll">
+          <h2 class="text-gray-900 dark:text-white text-4xl sm:text-5xl font-black leading-tight tracking-tight mb-4 text-reveal">
+            Sản phẩm <span class="text-primary">Nổi Bật</span>
+          </h2>
+          <p class="text-gray-700 dark:text-gray-300 text-lg max-w-2xl mx-auto mb-8 text-reveal">
+            Khám phá những mẫu landing page được yêu thích nhất, được thiết kế chuyên nghiệp và tối ưu cho mọi ngành nghề.
+          </p>
+          <a href="pages/shop/shop.html" class="inline-flex items-center gap-2 text-primary dark:text-blue-400 hover:text-primary/80 dark:hover:text-blue-300 transition-colors font-semibold">
+            <span>Xem tất cả sản phẩm</span>
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="product-card group relative overflow-hidden rounded-2xl border border-blue-200/50 dark:border-gray-800/50 bg-white dark:bg-gray-900/50 hover:border-primary/50 transition-all fade-on-scroll stagger-item shadow-md hover:shadow-xl">
+            <div class="aspect-[4/3] overflow-hidden relative">
+              <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCQNeCtNOtuH2uw8Vj3bEtEKwLJC6kArJ227YnCsxFbOL1ntNw_hf9HIuIw4dlhnFv1y_gc2qLp57SSCOjw9P2cjA2N7sZ14DG6QI9b-xIBZ4b3Z7LLIyBaz4vplqOfS55PB2FGqtpN1C1HuC-AACWHEwbqadSGliDASPX44j-5nEu5ss8dgX8FBFfHVr_zXqwVsNAgcOO6wjXuAt1pL66OrYjF31EhRr9HIcrZO6hlkM0jPPD8XCPfk2XYZpWUsTyda1-IOtGRIHcc");'></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-white/90 via-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-gray-900 dark:text-white text-lg font-bold mb-2 group-hover:text-primary transition-colors">Landing Page Bất động sản</h3>
+              <p class="text-primary text-xl font-black mb-4">1,200,000₫</p>
+              <a class="inline-flex items-center gap-2 text-primary text-sm font-semibold opacity-0 group-hover:opacity-100 transition-all duration-300" href="pages/product/product.html">
+                Xem chi tiết
+                <span class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+          <div class="product-card group relative overflow-hidden rounded-2xl border border-blue-200/50 dark:border-gray-800/50 bg-white dark:bg-gray-900/50 hover:border-primary/50 transition-all fade-on-scroll stagger-item shadow-md hover:shadow-xl">
+            <div class="aspect-[4/3] overflow-hidden relative">
+              <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBEk_oSO50FvS2PFNsTMrEqInGwJTFFA27WqDoSiydZj_WDGc0KcXTh1FOcfsLxbqB_YV9L9zzvg0hAC49m4u4E2Frz_-9aXd0BAaam_rpTlxKchiESF9QYHOm9i23SXt1J3Yu8EouomxAds6ww1FiKEEfYX4sU0KH12pkLkavQuEe7aCJDW6yfLBeZkNq05tEQySbUiZpL_5A7K6zc2M22ewAZRtCF-n23n_U-Xs0lcWdocns6jz2Nkr9NDvE1UFdSTTOtTvbA1RRH");'></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-white/90 via-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-gray-900 text-lg font-bold mb-2 group-hover:text-primary transition-colors">Landing Page Mỹ phẩm</h3>
+              <p class="text-primary text-xl font-black mb-4">990,000₫</p>
+              <a class="inline-flex items-center gap-2 text-primary text-sm font-semibold opacity-0 group-hover:opacity-100 transition-all duration-300" href="pages/product/product.html">
+                Xem chi tiết
+                <span class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+          <div class="product-card group relative overflow-hidden rounded-2xl border border-blue-200/50 dark:border-gray-800/50 bg-white dark:bg-gray-900/50 hover:border-primary/50 transition-all fade-on-scroll stagger-item shadow-md hover:shadow-xl">
+            <div class="aspect-[4/3] overflow-hidden relative">
+              <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAUIFjurFBcO-5e7Nnx7Xnkjac0wvxHwV9eEGlD9xfwSavHsPH557Dgqe8Sg3XH24ztEFUfPmwCsGwLHB0redZ9o_6r5UiahVNfFb7x9JSM29AD5kPy-c-MahFulQKoUJOZ9rddgHb6lPRntGbP3f213pniu-M3pBWfzLPCcAaRbLt4TrKpOK9tLEWG4idT5_pMX012GODSg8u1uALs6ZP8kryNRwgFOPixsKJnF1nawjHjpLEhOIGM7pWDYpFMj-k6KQ2SccyUasDK");'></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-white/90 via-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-gray-900 text-lg font-bold mb-2 group-hover:text-primary transition-colors">Landing Page Giáo dục</h3>
+              <p class="text-primary text-xl font-black mb-4">990,000₫</p>
+              <a class="inline-flex items-center gap-2 text-primary text-sm font-semibold opacity-0 group-hover:opacity-100 transition-all duration-300" href="pages/product/product.html">
+                Xem chi tiết
+                <span class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+          <div class="product-card group relative overflow-hidden rounded-2xl border border-blue-200/50 dark:border-gray-800/50 bg-white dark:bg-gray-900/50 hover:border-primary/50 transition-all fade-on-scroll stagger-item shadow-md hover:shadow-xl">
+            <div class="aspect-[4/3] overflow-hidden relative">
+              <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCCJu2L6sqccfFxHC7DkNdtwklzAcgTQzZvCqp9uuTVyzpwMKUXxHBPGmFprOnX3AHncP-ZneIwcDqiLjo26ZZDWPDIbM1KuFw3ygSpPxuEk_v31fcwqAa8DHgmLnEHuLHGkygIf2TzWbDXCvxeSVUdXxk7S6U5Hemz6x6RI2dVjJe3enFGUe_qSbvYVPMPPuBz0cmbhJDmqCvoHH0Eg-U-1ahDmyewKJEZIhxwX3SXoicCr73H8Dp3DKI37dW8liXOogaIPszDNVBc");'></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-white/90 via-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-gray-900 text-lg font-bold mb-2 group-hover:text-primary transition-colors">Landing Page SaaS</h3>
+              <p class="text-primary text-xl font-black mb-4">1,500,000₫</p>
+              <a class="inline-flex items-center gap-2 text-primary text-sm font-semibold opacity-0 group-hover:opacity-100 transition-all duration-300" href="pages/product/product.html">
+                Xem chi tiết
+                <span class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto text-center fade-on-scroll">
+        <div class="relative p-12 rounded-3xl bg-gradient-to-br from-blue-50 dark:from-gray-800 via-white dark:via-gray-900 to-blue-50/50 dark:to-gray-800 border border-primary/20 dark:border-primary/30 shadow-xl">
+          <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cg fill="%23137fec" fill-opacity="0.03"%3E%3Cpath d="M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-40 dark:opacity-20"></div>
+          <h2 class="text-gray-900 dark:text-white text-3xl sm:text-4xl font-black mb-4 relative z-10">
+            Sẵn sàng bắt đầu dự án của bạn?
+          </h2>
+          <p class="text-gray-700 dark:text-gray-300 text-lg mb-8 relative z-10">
+            Khám phá ngay kho mẫu landing page chuyên nghiệp và tìm giải pháp phù hợp nhất cho doanh nghiệp của bạn.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center relative z-10">
+            <a href="pages/shop/shop.html" class="inline-flex items-center justify-center gap-2 h-14 px-8 rounded-xl bg-primary text-white font-bold hover:bg-primary/90 transition-all hover:scale-105 hover:shadow-lg hover:shadow-primary/50 ripple">
+              <span>Xem tất cả mẫu</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+            <a href="pages/services/services.html" class="inline-flex items-center justify-center gap-2 h-14 px-8 rounded-xl bg-white dark:bg-gray-800 border-2 border-primary/30 dark:border-primary/50 text-primary dark:text-blue-400 font-semibold hover:bg-blue-50 dark:hover:bg-gray-700 hover:border-primary transition-all shadow-md">
+              <span>Liên hệ tư vấn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+  </div>
+  
+  <!-- Components Loader - Load at end of body -->
+  <script src="assets/js/components.js"></script>
+</body>
+</html>
